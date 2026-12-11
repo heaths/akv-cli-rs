@@ -5,6 +5,9 @@ updates:
   directory: /
   schedule:
     interval: weekly
+    day: monday
+    time: "04:00"
+    timezone: America/Los_Angeles
   cooldown:
     default-days: 7
   groups:
@@ -16,6 +19,9 @@ updates:
   directory: /
   schedule:
     interval: weekly
+    day: monday
+    time: "04:00"
+    timezone: America/Los_Angeles
   cooldown:
     default-days: 7
   groups:
@@ -27,6 +33,9 @@ updates:
   directory: /
   schedule:
     interval: weekly
+    day: monday
+    time: "04:00"
+    timezone: America/Los_Angeles
   cooldown:
     default-days: 7
   groups:
